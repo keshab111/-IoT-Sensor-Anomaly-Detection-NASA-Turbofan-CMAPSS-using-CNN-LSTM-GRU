@@ -1,0 +1,2 @@
+# -IoT-Sensor-Anomaly-Detection-NASA-Turbofan-CMAPSS-using-CNN-LSTM-GRU
+Here is a **clean, professional project description** you can use for GitHub, resume, LinkedIn, or portfolio.  ---  # 📌 **Project Description: IoT Sensor Data Anomaly Detection (NASA Turbofan – CMAPSS)**  This project builds an **AI-driven anomaly detection and predictive maintenance system** for industrial machines using the **NASA **
